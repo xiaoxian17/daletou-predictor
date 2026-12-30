@@ -270,7 +270,7 @@ function buildCIOption(key, theoretical, titleText) {
       text: titleText,
       left: "center",
       top: 6,
-      textStyle: { color: "#d4d4d8", fontSize: 13, fontWeight: 600 },
+      textStyle: { color: "#3f3f46", fontSize: 13, fontWeight: 600 },
     },
     tooltip: {
       backgroundColor: "rgba(26,26,36,0.95)",
@@ -291,7 +291,7 @@ function buildCIOption(key, theoretical, titleText) {
       type: "category",
       data: data.map((d) => d.name),
       axisLine: { lineStyle: { color: "#3f3f46" } },
-      axisLabel: { color: "#a1a1aa", rotate: 30, fontSize: 11 },
+      axisLabel: { color: "#52525b", rotate: 30, fontSize: 11 },
     },
     yAxis: {
       type: "value",
@@ -299,7 +299,7 @@ function buildCIOption(key, theoretical, titleText) {
       max: Math.min(1, maxHi + pad),
       axisLine: { lineStyle: { color: "#3f3f46" } },
       axisLabel: {
-        color: "#a1a1aa",
+        color: "#52525b",
         formatter: (v) => `${(v * 100).toFixed(1)}%`,
       },
       splitLine: { lineStyle: { color: "rgba(24,42,82,0.07)" } },
@@ -447,7 +447,7 @@ const backChartOption = computed(() =>
   display: flex;
   gap: 16px;
   font-size: 12px;
-  color: #a1a1aa;
+  color: #52525b;
 }
 .wf-legend .box {
   display: inline-block;
@@ -472,7 +472,7 @@ const backChartOption = computed(() =>
 }
 .f-label {
   font-size: 12px;
-  color: #a1a1aa;
+  color: #52525b;
   margin-bottom: 4px;
 }
 .f-val {
@@ -509,7 +509,7 @@ const backChartOption = computed(() =>
   margin: 10px 0 0;
   padding-left: 20px;
   line-height: 1.85;
-  color: #d4d4d8;
+  color: #3f3f46;
 }
 .bullets code {
   font-size: 12px;
@@ -540,7 +540,7 @@ const backChartOption = computed(() =>
   border-bottom: 1px solid rgba(255, 255, 255, 0.58);
 }
 .table th {
-  color: #a1a1aa;
+  color: #52525b;
   font-weight: 600;
   background: rgba(255, 255, 255, 0.52);
 }
@@ -558,7 +558,7 @@ const backChartOption = computed(() =>
 }
 .verdict {
   font-size: 12px;
-  color: #d4d4d8;
+  color: #3f3f46;
 }
 .model-badge {
   display: inline-flex;
