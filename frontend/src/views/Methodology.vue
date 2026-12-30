@@ -275,7 +275,7 @@ function buildCIOption(key, theoretical, titleText) {
     tooltip: {
       backgroundColor: "rgba(26,26,36,0.95)",
       borderColor: "rgba(255,255,255,0.14)",
-      textStyle: { color: "#f4f4f5" },
+      textStyle: { color: "#1d1d1f" },
       formatter: (p) => {
         const d = p.data;
         return `<b>${d.name}</b><br/>
@@ -302,7 +302,7 @@ function buildCIOption(key, theoretical, titleText) {
         color: "#a1a1aa",
         formatter: (v) => `${(v * 100).toFixed(1)}%`,
       },
-      splitLine: { lineStyle: { color: "rgba(255,255,255,0.05)" } },
+      splitLine: { lineStyle: { color: "rgba(24,42,82,0.07)" } },
     },
     series: [
       {
@@ -345,7 +345,7 @@ function buildCIOption(key, theoretical, titleText) {
                 shape: { cx: pMid[0], cy: pMid[1], r: 6 },
                 style: {
                   fill: d.sig ? "#facc15" : d.color,
-                  stroke: "#0a0a0f",
+                  stroke: "#f3f4f8",
                   lineWidth: 2,
                 },
               },
@@ -388,15 +388,15 @@ const backChartOption = computed(() =>
   color: rgba(212, 212, 216, 0.7);
 }
 .card {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.42);
+  border: 1px solid rgba(24, 42, 82, 0.06);
   border-radius: 16px;
   padding: 20px 22px;
 }
 .card-title {
   font-size: 15px;
   font-weight: 700;
-  color: #f4f4f5;
+  color: #1d1d1f;
   margin-bottom: 14px;
   display: flex;
   align-items: center;
@@ -404,7 +404,7 @@ const backChartOption = computed(() =>
 }
 .chip {
   background: rgba(59, 130, 246, 0.12);
-  color: #93c5fd;
+  color: #0058b0;
   font-size: 12px;
   font-weight: 500;
   padding: 2px 10px;
@@ -478,7 +478,7 @@ const backChartOption = computed(() =>
 .f-val {
   font-size: 15px;
   font-family: var(--mono, monospace);
-  color: #f4f4f5;
+  color: #1d1d1f;
 }
 .f-val b {
   color: #facc15;
@@ -499,7 +499,7 @@ const backChartOption = computed(() =>
 }
 .k-note code {
   font-size: 12px;
-  color: #93c5fd;
+  color: #0058b0;
   background: rgba(59, 130, 246, 0.12);
   padding: 1px 6px;
   border-radius: 4px;
@@ -513,7 +513,7 @@ const backChartOption = computed(() =>
 }
 .bullets code {
   font-size: 12px;
-  color: #93c5fd;
+  color: #0058b0;
   background: rgba(59, 130, 246, 0.12);
   padding: 1px 6px;
   border-radius: 4px;
@@ -537,12 +537,12 @@ const backChartOption = computed(() =>
 .table td {
   padding: 10px 8px;
   text-align: left;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.58);
 }
 .table th {
   color: #a1a1aa;
   font-weight: 600;
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(255, 255, 255, 0.52);
 }
 .mono {
   font-family: var(--mono, monospace);
@@ -573,18 +573,18 @@ const backChartOption = computed(() =>
 .model-badge[data-model="frequency"] { background: #3b82f6; }
 .model-badge[data-model="bayesian"] { background: #06b6d4; }
 .model-badge[data-model="markov"] { background: #a855f7; }
-.model-badge[data-model="xgboost"] { background: #84cc16; color: #0a0a0f; }
+.model-badge[data-model="xgboost"] { background: #84cc16; color: #f3f4f8; }
 .model-badge[data-model="lstm"] { background: #ec4899; }
 .model-badge[data-model="transformer"] { background: #f43f5e; }
 .model-badge[data-model="genetic"] { background: #10b981; }
-.model-badge[data-model="ensemble"] { background: #f59e0b; color: #0a0a0f; }
+.model-badge[data-model="ensemble"] { background: #f59e0b; color: #f3f4f8; }
 
 .warn-banner {
   margin: 0 0 14px;
   padding: 10px 14px;
   background: rgba(250, 204, 21, 0.1);
   border: 1px solid rgba(250, 204, 21, 0.3);
-  color: #fde68a;
+  color: #b45309;
   border-radius: 8px;
   font-size: 13px;
 }
@@ -603,7 +603,7 @@ const backChartOption = computed(() =>
 .tip {
   margin-top: 12px;
   padding-top: 12px;
-  border-top: 1px dashed rgba(255, 255, 255, 0.08);
+  border-top: 1px dashed rgba(24, 42, 82, 0.09);
   font-size: 13px;
 }
 </style>
