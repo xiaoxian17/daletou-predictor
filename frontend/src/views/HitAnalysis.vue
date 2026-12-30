@@ -458,7 +458,7 @@ const hitMatrixOption = computed(() => {
     tooltip: {
       backgroundColor: "rgba(26,26,36,0.95)",
       borderColor: "rgba(255,255,255,0.14)",
-      textStyle: { color: "#f4f4f5" },
+      textStyle: { color: "#1d1d1f" },
       formatter: (p) => {
         const [f, b, c, win] = p.data;
         return `前区命中 ${f} + 后区命中 ${b}<br/>共 <b>${c}</b> 注${win ? " · 🎉 中奖" : ""}`;
@@ -474,7 +474,7 @@ const hitMatrixOption = computed(() => {
       nameTextStyle: { color: "#a1a1aa", fontSize: 11 },
       axisLine: { lineStyle: { color: "#3f3f46" } },
       axisLabel: { color: "#a1a1aa" },
-      splitArea: { show: true, areaStyle: { color: ["rgba(255,255,255,0.01)"] } },
+      splitArea: { show: true, areaStyle: { color: ["rgba(24,42,82,0.015)"] } },
     },
     yAxis: {
       type: "category",
@@ -506,8 +506,8 @@ const hitMatrixOption = computed(() => {
           color: "#fff",
           fontWeight: 600,
         },
-        itemStyle: { borderColor: "#0a0a0f", borderWidth: 1 },
-        emphasis: { itemStyle: { borderColor: "#fcd34d", borderWidth: 2 } },
+        itemStyle: { borderColor: "#f3f4f8", borderWidth: 1 },
+        emphasis: { itemStyle: { borderColor: "#b45309", borderWidth: 2 } },
       },
     ],
   };
@@ -534,7 +534,7 @@ const issueModelHeatOption = computed(() => {
     tooltip: {
       backgroundColor: "rgba(26,26,36,0.95)",
       borderColor: "rgba(255,255,255,0.14)",
-      textStyle: { color: "#f4f4f5" },
+      textStyle: { color: "#1d1d1f" },
       formatter: (p) => {
         const issue = issuesSorted[p.data[0]]?.issue;
         const model = modelOrder[p.data[1]];
@@ -575,7 +575,7 @@ const issueModelHeatOption = computed(() => {
           color: "#fff",
           fontWeight: 600,
         },
-        itemStyle: { borderColor: "#0a0a0f", borderWidth: 1 },
+        itemStyle: { borderColor: "#f3f4f8", borderWidth: 1 },
       },
     ],
   };
@@ -664,7 +664,7 @@ onMounted(async () => {
 .kpi-card {
   padding: 18px 20px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.015));
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.44));
   border: 1px solid var(--border);
 }
 .kpi-label {
@@ -724,17 +724,17 @@ onMounted(async () => {
   font-weight: 600;
   padding: 2px 10px;
   border-radius: 99px;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 42, 82, 0.06);
   color: var(--text-1);
 }
-.prize-badge[data-level="p1"] { background: rgba(250, 204, 21, 0.22); color: #fde68a; }
+.prize-badge[data-level="p1"] { background: rgba(250, 204, 21, 0.22); color: #b45309; }
 .prize-badge[data-level="p2"] { background: rgba(251, 146, 60, 0.22); color: #fed7aa; }
-.prize-badge[data-level="p3"] { background: rgba(239, 68, 68, 0.2); color: #fca5a5; }
+.prize-badge[data-level="p3"] { background: rgba(239, 68, 68, 0.2); color: #c92a2a; }
 .prize-badge[data-level="p4"] { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
-.prize-badge[data-level="p5"] { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+.prize-badge[data-level="p5"] { background: rgba(168, 85, 247, 0.2); color: #6d28d9; }
 .prize-badge[data-level="p6"] { background: rgba(99, 102, 241, 0.2); color: #c7d2fe; }
 .prize-badge[data-level="p7"] { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
-.prize-badge[data-level="p8"] { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
+.prize-badge[data-level="p8"] { background: rgba(16, 185, 129, 0.2); color: #1f8a3c; }
 .prize-badge[data-level="p9"] { background: rgba(132, 204, 22, 0.2); color: #bef264; }
 
 .ball-tag {
@@ -747,8 +747,8 @@ onMounted(async () => {
   font-family: var(--font-mono);
   font-size: 12px;
 }
-.ball-tag.front-tag { background: rgba(239, 68, 68, 0.18); color: #fca5a5; }
-.ball-tag.back-tag { background: rgba(59, 130, 246, 0.18); color: #93c5fd; }
+.ball-tag.front-tag { background: rgba(239, 68, 68, 0.18); color: #c92a2a; }
+.ball-tag.back-tag { background: rgba(59, 130, 246, 0.18); color: #0058b0; }
 
 /* 模型徽章（复用全局） */
 .model-badge {
@@ -756,17 +756,17 @@ onMounted(async () => {
   font-weight: 600;
   padding: 3px 8px;
   border-radius: 6px;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 42, 82, 0.06);
 }
 .model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #d4d4d8; }
-.model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
+.model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #0058b0; }
 .model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
-.model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+.model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #6d28d9; }
 .model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #bef264; }
 .model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
 .model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #fda4af; }
-.model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
-.model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+.model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #1f8a3c; }
+.model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #b45309; }
 
 /* 热力图布局 */
 .grid-2 {
@@ -800,7 +800,7 @@ onMounted(async () => {
   display: inline-block;
   width: 10px;
   height: 10px;
-  background: #fcd34d;
+  background: #b45309;
   border-radius: 2px;
   margin: 0 4px;
   vertical-align: middle;
@@ -811,7 +811,7 @@ onMounted(async () => {
 .select {
   padding: 6px 10px;
   font-size: 13px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.52);
   border: 1px solid var(--border);
   border-radius: 8px;
   color: var(--text-1);
@@ -822,7 +822,7 @@ onMounted(async () => {
 .issue-card {
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.025);
+  background: rgba(255, 255, 255, 0.46);
   overflow: hidden;
 }
 .issue-head {
@@ -833,7 +833,7 @@ onMounted(async () => {
   cursor: pointer;
   gap: 16px;
 }
-.issue-head:hover { background: rgba(255, 255, 255, 0.03); }
+.issue-head:hover { background: rgba(255, 255, 255, 0.52); }
 
 .issue-no {
   font-size: 14px;
@@ -852,11 +852,11 @@ onMounted(async () => {
   font-size: 12px;
   padding: 4px 10px;
   border-radius: 99px;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 42, 82, 0.06);
   font-family: var(--font-mono);
 }
-.meta-chip.up { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
-.meta-chip.down { background: rgba(239, 68, 68, 0.15); color: #fca5a5; }
+.meta-chip.up { background: rgba(16, 185, 129, 0.18); color: #1f8a3c; }
+.meta-chip.down { background: rgba(239, 68, 68, 0.15); color: #c92a2a; }
 .fold-arrow {
   display: inline-block;
   color: var(--text-3);
@@ -876,7 +876,7 @@ onMounted(async () => {
 .detail-row {
   padding: 12px 14px;
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.025);
+  background: rgba(255, 255, 255, 0.46);
   border: 1px solid var(--border);
 }
 .detail-row.is-win {
@@ -896,9 +896,9 @@ onMounted(async () => {
   font-family: var(--font-mono);
   padding: 2px 8px;
   border-radius: 99px;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 42, 82, 0.06);
 }
-.detail-tag.up { background: rgba(250, 204, 21, 0.2); color: #fde68a; }
+.detail-tag.up { background: rgba(250, 204, 21, 0.2); color: #b45309; }
 
 .ticket-list {
   display: flex;
@@ -925,7 +925,7 @@ onMounted(async () => {
 }
 .ticket-hit { font-size: 13px; color: var(--text-2); }
 .ticket-prize { font-size: 12px; }
-.ticket-prize.up { color: #fde68a; font-weight: 700; }
+.ticket-prize.up { color: #b45309; font-weight: 700; }
 .ticket-prize.muted { color: var(--text-3); }
 
 @media (max-width: 640px) {
@@ -942,7 +942,7 @@ onMounted(async () => {
   text-align: center;
   border: 1px dashed var(--border);
   border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.015);
+  background: rgba(255, 255, 255, 0.36);
 }
 .empty-icon { font-size: 44px; margin-bottom: 12px; opacity: 0.9; }
 .empty-title { font-size: 18px; font-weight: 700; color: var(--text-1); margin-bottom: 8px; }
