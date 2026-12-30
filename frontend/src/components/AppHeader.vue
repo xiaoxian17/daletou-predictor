@@ -4,7 +4,6 @@
       <router-link to="/" class="brand">
         <span class="brand-text">
           <b>大乐透</b>
-          <small>Data-Driven Lab</small>
         </span>
       </router-link>
 
