@@ -706,13 +706,13 @@ onBeforeUnmount(() => {
   background: rgba(24, 42, 82, 0.06);
   color: var(--text-1);
 }
-.model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #d4d4d8; }
+.model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #3f3f46; }
 .model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #0058b0; }
-.model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
+.model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #0e7490; }
 .model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #6d28d9; }
-.model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #bef264; }
-.model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
-.model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #fda4af; }
+.model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #3f6212; }
+.model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #be185d; }
+.model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #be123c; }
 .model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #1f8a3c; }
 .model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #b45309; }
 
