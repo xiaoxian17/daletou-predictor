@@ -144,7 +144,7 @@ const hitChartOption = computed(() => {
       trigger: "axis",
       backgroundColor: "rgba(26,26,36,0.95)",
       borderColor: "rgba(255,255,255,0.14)",
-      textStyle: { color: "#f4f4f5" },
+      textStyle: { color: "#1d1d1f" },
       valueFormatter: (v) => (v === null ? "—" : `${v}%`),
     },
     legend: { top: 5, textStyle: { color: "#a1a1aa" }, icon: "roundRect" },
@@ -157,7 +157,7 @@ const hitChartOption = computed(() => {
     yAxis: {
       type: "value",
       axisLine: { lineStyle: { color: "#3f3f46" } },
-      splitLine: { lineStyle: { color: "rgba(255,255,255,0.04)" } },
+      splitLine: { lineStyle: { color: "rgba(24,42,82,0.06)" } },
       axisLabel: { formatter: "{value}%", color: "#71717a" },
     },
     dataZoom: [{ type: "inside" }, { type: "slider", height: 20, bottom: 10 }],
@@ -192,7 +192,7 @@ const roiChartOption = computed(() => {
       trigger: "axis",
       backgroundColor: "rgba(26,26,36,0.95)",
       borderColor: "rgba(255,255,255,0.14)",
-      textStyle: { color: "#f4f4f5" },
+      textStyle: { color: "#1d1d1f" },
       valueFormatter: (v) => (v === null ? "—" : `${v}%`),
     },
     legend: {
@@ -209,7 +209,7 @@ const roiChartOption = computed(() => {
     yAxis: {
       type: "value",
       axisLine: { lineStyle: { color: "#3f3f46" } },
-      splitLine: { lineStyle: { color: "rgba(255,255,255,0.04)" } },
+      splitLine: { lineStyle: { color: "rgba(24,42,82,0.06)" } },
       axisLabel: { formatter: "{value}%", color: "#71717a" },
     },
     dataZoom: [{ type: "inside" }, { type: "slider", height: 20, bottom: 10 }],
@@ -257,7 +257,7 @@ const freqChartOption = computed(() => {
         name: "前区",
         nameTextStyle: { color: "#a1a1aa" },
         axisLine: { lineStyle: { color: "#3f3f46" } },
-        splitLine: { lineStyle: { color: "rgba(255,255,255,0.04)" } },
+        splitLine: { lineStyle: { color: "rgba(24,42,82,0.06)" } },
         axisLabel: { color: "#71717a" },
       },
       {
@@ -266,7 +266,7 @@ const freqChartOption = computed(() => {
         name: "后区",
         nameTextStyle: { color: "#a1a1aa" },
         axisLine: { lineStyle: { color: "#3f3f46" } },
-        splitLine: { lineStyle: { color: "rgba(255,255,255,0.04)" } },
+        splitLine: { lineStyle: { color: "rgba(24,42,82,0.06)" } },
         axisLabel: { color: "#71717a" },
       },
     ],
@@ -274,7 +274,7 @@ const freqChartOption = computed(() => {
       trigger: "axis",
       backgroundColor: "rgba(26,26,36,0.95)",
       borderColor: "rgba(255,255,255,0.14)",
-      textStyle: { color: "#f4f4f5" },
+      textStyle: { color: "#1d1d1f" },
     },
     series: [
       {
@@ -376,18 +376,18 @@ onMounted(async () => {
   font-weight: 600;
   padding: 3px 8px;
   border-radius: 6px;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 42, 82, 0.06);
 }
 
 .model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #d4d4d8; }
-.model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
+.model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #0058b0; }
 .model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
-.model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+.model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #6d28d9; }
 .model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #bef264; }
 .model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
 .model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #fda4af; }
-.model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
-.model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+.model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #1f8a3c; }
+.model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #b45309; }
 
 .chart {
   height: 400px;
@@ -402,7 +402,7 @@ onMounted(async () => {
   text-align: center;
   border: 1px dashed var(--border);
   border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.015);
+  background: rgba(255, 255, 255, 0.36);
 }
 .empty-icon {
   font-size: 44px;
