@@ -1,11 +1,10 @@
 <template>
-  <header class="header">
-    <div class="container header-inner">
+  <header class="header-wrap">
+    <div class="header">
       <router-link to="/" class="brand">
-        <span class="logo">乐</span>
         <span class="brand-text">
-          <b>大乐透预测实验室</b>
-          <small>Data-Driven Lottery Lab</small>
+          <b>大乐透</b>
+          <small>Data-Driven Lab</small>
         </span>
       </router-link>
 
@@ -37,103 +36,99 @@ const navs = [
 </script>
 
 <style scoped>
-.header {
+.header-wrap {
   position: sticky;
   top: 0;
-  z-index: 10;
-  padding: 16px 0;
-  background: rgba(10, 10, 15, 0.7);
-  backdrop-filter: saturate(180%) blur(20px);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  border-bottom: 1px solid var(--border);
+  z-index: 20;
+  padding: 12px 20px 6px;
 }
 
-.header-inner {
+.header {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 8px 10px 8px 20px;
+  border-radius: 999px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 16px;
+  background: var(--glass-strong);
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
-}
-
-.logo {
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
-  background: var(--grad-primary);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 900;
-  color: #fff;
-  font-size: 20px;
-  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+  gap: 10px;
+  flex-shrink: 0;
 }
 
 .brand-text {
   display: flex;
   flex-direction: column;
-  line-height: 1.1;
+  line-height: 1.15;
 }
 
 .brand-text b {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-1);
 }
 
 .brand-text small {
-  font-size: 11px;
+  font-size: 10.5px;
   color: var(--text-3);
-  font-family: var(--font-mono);
-  letter-spacing: 0.04em;
+  letter-spacing: 0.01em;
 }
 
 .nav {
-  display: flex;
-  gap: 4px;
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(118, 128, 150, 0.10);
+  box-shadow: inset 0 1px 2px rgba(20, 30, 55, 0.06);
+  gap: 2px;
 }
 
 .nav-link {
-  padding: 8px 14px;
-  border-radius: 99px;
-  font-size: 14px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  font-size: 13px;
   font-weight: 500;
   color: var(--text-2);
-  transition: all 0.15s ease;
+  white-space: nowrap;
+  transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .nav-link:hover {
   color: var(--text-1);
-  background: rgba(255, 255, 255, 0.04);
 }
 
 .nav-link.active {
   color: var(--text-1);
-  background: rgba(255, 255, 255, 0.08);
-  box-shadow: inset 0 0 0 1px var(--border-strong);
+  font-weight: 600;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(248, 250, 255, 0.88));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 3px 10px rgba(24, 42, 82, 0.10),
+    0 1px 2px rgba(24, 42, 82, 0.05);
 }
 
 @media (max-width: 768px) {
-  .brand-text small {
-    display: none;
-  }
-  .brand-text b {
-    font-size: 13px;
-  }
+  .header-wrap { padding: 10px 12px 4px; }
+  .header { border-radius: 22px; padding: 8px 10px; gap: 10px; }
+  .brand-text small { display: none; }
+  .brand-text b { font-size: 14px; }
   .nav {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    max-width: 60vw;
+    max-width: 72vw;
   }
-  .nav-link {
-    padding: 6px 10px;
-    font-size: 12px;
-    flex-shrink: 0;
-  }
+  .nav-link { padding: 5px 10px; font-size: 12px; flex-shrink: 0; }
 }
 </style>
