@@ -1,19 +1,5 @@
 <template>
   <div class="container home">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero-badge">
-        <span class="dot" />
-        {{ meta ? `已分析 ${meta.total_draws} 期 · 9 模型 · 数据更新于 ${formatTime(meta.generated_at)}` : "加载中…" }}
-      </div>
-      <h1 class="title">
-        让算法和 <span class="grad-red">概率</span> 掰手腕
-      </h1>
-      <p class="subtitle">
-        每期 9 个模型各出 1 注，开奖后透明公布命中率。<br />
-        <b>验证"预测"到底比随机强多少。</b>
-      </p>
-    </section>
 
     <PortfolioCard v-if="nextPrediction && !nextPrediction.real" :issue="nextPrediction.issue" :report="portfolio" :loaded="portfolioLoaded" />
 
