@@ -183,7 +183,7 @@ const variants = { original: "原预测", retrained: "重训重算" };
 }
 
 .ticket-result.win {
-  color: #6ee7b7;
+  color: #1f8a3c;
 }
 
 .comparison-note {
