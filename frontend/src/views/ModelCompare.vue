@@ -138,7 +138,7 @@ const hitChartOption = computed(() => {
 
   return {
     backgroundColor: "transparent",
-    textStyle: { color: "#a1a1aa", fontFamily: "inherit" },
+    textStyle: { color: "#52525b", fontFamily: "inherit" },
     grid: { left: 50, right: 20, top: 40, bottom: 60 },
     tooltip: {
       trigger: "axis",
@@ -147,7 +147,7 @@ const hitChartOption = computed(() => {
       textStyle: { color: "#1d1d1f" },
       valueFormatter: (v) => (v === null ? "—" : `${v}%`),
     },
-    legend: { top: 5, textStyle: { color: "#a1a1aa" }, icon: "roundRect" },
+    legend: { top: 5, textStyle: { color: "#52525b" }, icon: "roundRect" },
     xAxis: {
       type: "category",
       data: xAxis,
@@ -186,7 +186,7 @@ const roiChartOption = computed(() => {
 
   return {
     backgroundColor: "transparent",
-    textStyle: { color: "#a1a1aa", fontFamily: "inherit" },
+    textStyle: { color: "#52525b", fontFamily: "inherit" },
     grid: { left: 50, right: 20, top: 40, bottom: 50 },
     tooltip: {
       trigger: "axis",
@@ -197,7 +197,7 @@ const roiChartOption = computed(() => {
     },
     legend: {
       top: 5,
-      textStyle: { color: "#a1a1aa" },
+      textStyle: { color: "#52525b" },
       icon: "roundRect",
     },
     xAxis: {
@@ -229,7 +229,7 @@ const freqChartOption = computed(() => {
 
   return {
     backgroundColor: "transparent",
-    textStyle: { color: "#a1a1aa" },
+    textStyle: { color: "#52525b" },
     grid: [
       { left: 50, right: 20, top: 50, height: 120 },
       { left: 50, right: 20, top: 230, height: 80 },
@@ -255,7 +255,7 @@ const freqChartOption = computed(() => {
         gridIndex: 0,
         type: "value",
         name: "前区",
-        nameTextStyle: { color: "#a1a1aa" },
+        nameTextStyle: { color: "#52525b" },
         axisLine: { lineStyle: { color: "#3f3f46" } },
         splitLine: { lineStyle: { color: "rgba(24,42,82,0.06)" } },
         axisLabel: { color: "#71717a" },
@@ -264,7 +264,7 @@ const freqChartOption = computed(() => {
         gridIndex: 1,
         type: "value",
         name: "后区",
-        nameTextStyle: { color: "#a1a1aa" },
+        nameTextStyle: { color: "#52525b" },
         axisLine: { lineStyle: { color: "#3f3f46" } },
         splitLine: { lineStyle: { color: "rgba(24,42,82,0.06)" } },
         axisLabel: { color: "#71717a" },
@@ -379,13 +379,13 @@ onMounted(async () => {
   background: rgba(24, 42, 82, 0.06);
 }
 
-.model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #d4d4d8; }
+.model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #3f3f46; }
 .model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #0058b0; }
-.model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
+.model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #0e7490; }
 .model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #6d28d9; }
-.model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #bef264; }
-.model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
-.model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #fda4af; }
+.model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #3f6212; }
+.model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #be185d; }
+.model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #be123c; }
 .model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #1f8a3c; }
 .model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #b45309; }
 
