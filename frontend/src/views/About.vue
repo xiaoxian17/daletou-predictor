@@ -171,7 +171,7 @@
   height: 24px;
   border-radius: 50%;
   background: rgba(245, 158, 11, 0.15);
-  color: #fcd34d;
+  color: #b45309;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -217,8 +217,8 @@
   font-size: 12px;
   padding: 2px 6px;
   border-radius: 4px;
-  background: rgba(255, 255, 255, 0.06);
-  color: #fca5a5;
+  background: rgba(24, 42, 82, 0.06);
+  color: #c92a2a;
 }
 
 .section.warn {
@@ -235,7 +235,7 @@
 .model-item {
   padding: 12px 14px;
   border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(255, 255, 255, 0.42);
   border: 1px solid var(--border);
 }
 
@@ -251,16 +251,16 @@
   font-weight: 600;
   padding: 3px 8px;
   border-radius: 6px;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 42, 82, 0.06);
 }
 
 .model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #d4d4d8; }
-.model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
+.model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #0058b0; }
 .model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
-.model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+.model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #6d28d9; }
 .model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #bef264; }
 .model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
 .model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #fda4af; }
-.model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
-.model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+.model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #1f8a3c; }
+.model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #b45309; }
 </style>
