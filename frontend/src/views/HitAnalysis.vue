@@ -471,9 +471,9 @@ const hitMatrixOption = computed(() => {
       name: "前区命中",
       nameLocation: "middle",
       nameGap: 30,
-      nameTextStyle: { color: "#a1a1aa", fontSize: 11 },
+      nameTextStyle: { color: "#52525b", fontSize: 11 },
       axisLine: { lineStyle: { color: "#3f3f46" } },
-      axisLabel: { color: "#a1a1aa" },
+      axisLabel: { color: "#52525b" },
       splitArea: { show: true, areaStyle: { color: ["rgba(24,42,82,0.015)"] } },
     },
     yAxis: {
@@ -482,9 +482,9 @@ const hitMatrixOption = computed(() => {
       name: "后区命中",
       nameLocation: "middle",
       nameGap: 30,
-      nameTextStyle: { color: "#a1a1aa", fontSize: 11 },
+      nameTextStyle: { color: "#52525b", fontSize: 11 },
       axisLine: { lineStyle: { color: "#3f3f46" } },
-      axisLabel: { color: "#a1a1aa" },
+      axisLabel: { color: "#52525b" },
     },
     visualMap: {
       min: 0,
@@ -493,7 +493,7 @@ const hitMatrixOption = computed(() => {
       orient: "horizontal",
       left: "center",
       bottom: 5,
-      textStyle: { color: "#a1a1aa" },
+      textStyle: { color: "#52525b" },
       inRange: { color: ["#1e293b", "#2563eb", "#f59e0b", "#ef4444"] },
     },
     series: [
@@ -553,7 +553,7 @@ const issueModelHeatOption = computed(() => {
       type: "category",
       data: modelOrder.map((m) => MODEL_LABELS[m] || m),
       axisLine: { lineStyle: { color: "#3f3f46" } },
-      axisLabel: { color: "#a1a1aa", fontSize: 12 },
+      axisLabel: { color: "#52525b", fontSize: 12 },
     },
     visualMap: {
       min: 0,
@@ -562,7 +562,7 @@ const issueModelHeatOption = computed(() => {
       orient: "horizontal",
       left: "center",
       bottom: 10,
-      textStyle: { color: "#a1a1aa" },
+      textStyle: { color: "#52525b" },
       inRange: { color: ["#1e293b", "#1d4ed8", "#f59e0b", "#ef4444"] },
     },
     series: [
@@ -730,12 +730,12 @@ onMounted(async () => {
 .prize-badge[data-level="p1"] { background: rgba(250, 204, 21, 0.22); color: #b45309; }
 .prize-badge[data-level="p2"] { background: rgba(251, 146, 60, 0.22); color: #fed7aa; }
 .prize-badge[data-level="p3"] { background: rgba(239, 68, 68, 0.2); color: #c92a2a; }
-.prize-badge[data-level="p4"] { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
+.prize-badge[data-level="p4"] { background: rgba(236, 72, 153, 0.2); color: #be185d; }
 .prize-badge[data-level="p5"] { background: rgba(168, 85, 247, 0.2); color: #6d28d9; }
 .prize-badge[data-level="p6"] { background: rgba(99, 102, 241, 0.2); color: #c7d2fe; }
-.prize-badge[data-level="p7"] { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
+.prize-badge[data-level="p7"] { background: rgba(6, 182, 212, 0.2); color: #0e7490; }
 .prize-badge[data-level="p8"] { background: rgba(16, 185, 129, 0.2); color: #1f8a3c; }
-.prize-badge[data-level="p9"] { background: rgba(132, 204, 22, 0.2); color: #bef264; }
+.prize-badge[data-level="p9"] { background: rgba(132, 204, 22, 0.2); color: #3f6212; }
 
 .ball-tag {
   display: inline-block;
@@ -758,13 +758,13 @@ onMounted(async () => {
   border-radius: 6px;
   background: rgba(24, 42, 82, 0.06);
 }
-.model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #d4d4d8; }
+.model-badge[data-model="random"] { background: rgba(113, 113, 122, 0.2); color: #3f3f46; }
 .model-badge[data-model="frequency"] { background: rgba(59, 130, 246, 0.2); color: #0058b0; }
-.model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
+.model-badge[data-model="bayesian"] { background: rgba(6, 182, 212, 0.2); color: #0e7490; }
 .model-badge[data-model="markov"] { background: rgba(168, 85, 247, 0.2); color: #6d28d9; }
-.model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #bef264; }
-.model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
-.model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #fda4af; }
+.model-badge[data-model="xgboost"] { background: rgba(132, 204, 22, 0.2); color: #3f6212; }
+.model-badge[data-model="lstm"] { background: rgba(236, 72, 153, 0.2); color: #be185d; }
+.model-badge[data-model="transformer"] { background: rgba(244, 63, 94, 0.2); color: #be123c; }
 .model-badge[data-model="genetic"] { background: rgba(16, 185, 129, 0.2); color: #1f8a3c; }
 .model-badge[data-model="ensemble"] { background: rgba(245, 158, 11, 0.2); color: #b45309; }
 
