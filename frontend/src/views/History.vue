@@ -193,7 +193,7 @@ onMounted(async () => {
 .input, .select {
   padding: 8px 10px;
   font-size: 13px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.52);
   border: 1px solid var(--border);
   border-radius: 8px;
   color: var(--text-1);
@@ -202,7 +202,7 @@ onMounted(async () => {
 .input:focus, .select:focus {
   outline: none;
   border-color: var(--border-strong);
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(24, 42, 82, 0.06);
 }
 
 .tool-spacer { flex: 1; }
@@ -253,7 +253,7 @@ onMounted(async () => {
   text-align: center;
   border: 1px dashed var(--border);
   border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.015);
+  background: rgba(255, 255, 255, 0.36);
 }
 .empty-state.small { padding: 32px 24px; }
 .empty-icon { font-size: 44px; margin-bottom: 12px; opacity: 0.9; }
