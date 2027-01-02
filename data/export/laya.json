@@ -1329,6 +1329,67 @@
   },
   "decisions": [
     {
+      "issue": "27002",
+      "selected_model": "genetic",
+      "label": "遗传算法",
+      "front": [
+        5,
+        6,
+        18,
+        19,
+        27
+      ],
+      "back": [
+        7,
+        12
+      ],
+      "score": 0.1285,
+      "model_version": "daletou-decision-v1",
+      "trained_through_issue": "26116",
+      "candidate_scores": [
+        {
+          "model": "random",
+          "score": 0.0612
+        },
+        {
+          "model": "frequency",
+          "score": 0.0529
+        },
+        {
+          "model": "bayesian",
+          "score": 0.0513
+        },
+        {
+          "model": "markov",
+          "score": 0.0575
+        },
+        {
+          "model": "xgboost",
+          "score": 0.08
+        },
+        {
+          "model": "lstm",
+          "score": 0.0459
+        },
+        {
+          "model": "transformer",
+          "score": 0.1248
+        },
+        {
+          "model": "genetic",
+          "score": 0.1285
+        },
+        {
+          "model": "ensemble",
+          "score": 0.0558
+        }
+      ],
+      "kind": "prospective",
+      "result": null,
+      "decided_at": "2027-01-02T16:52:53.077279+00:00",
+      "source_sha256": "95cb28b94b9cb5f0d3468b1155ad399cee40910bf1a915dc90f9aa89e365ed55"
+    },
+    {
       "issue": "26151",
       "selected_model": "random",
       "label": "随机基线",
@@ -4483,7 +4544,7 @@
       "trained_through_issue": "26098"
     }
   ],
-  "generated_at": "2026-12-30T17:35:06+00:00",
+  "generated_at": "2027-01-02T16:52:53+00:00",
   "active_model": {
     "version": "daletou-decision-v1",
     "model_path": "~/laya-lab/models/daletou-decision-v1",
